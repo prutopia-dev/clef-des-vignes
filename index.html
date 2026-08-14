@@ -1,0 +1,830 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Clef des Vignes | Association de musique</title>
+<meta name="description" content="La Clef des Vignes, association de musique au cœur du vignoble. Éveil musical, chant choral, guitare, piano et ateliers d'ensemble pour tous les âges. Cours d'essai gratuit.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://clefdesvignes.prutopia.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Clef des Vignes">
+<meta property="og:title" content="La Clef des Vignes | Association de musique">
+<meta property="og:description" content="Éveil musical, chant choral, guitare, piano et ateliers d'ensemble, au cœur du vignoble. Cours d'essai gratuit.">
+<meta property="og:url" content="https://clefdesvignes.prutopia.net/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="La Clef des Vignes | Association de musique">
+<meta name="twitter:description" content="Éveil musical, chant choral, guitare, piano et ateliers d'ensemble, au cœur du vignoble.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%236E1E2E'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23F3ECDD'%3E%F0%9D%84%9E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,500;1,9..144,600&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --parch:#F4EEE0;         /* parchemin / fond */
+    --parch-2:#EAE0C9;       /* panneaux */
+    --parch-3:#E1D5B8;       /* lignes / bordures sur parchemin */
+    --ink:#2A1418;           /* encre bordeaux-noir */
+    --ink-dim:#6E5A50;       /* texte secondaire */
+    --bordeaux:#6E1E2E;      /* accent principal */
+    --bordeaux-deep:#4A1420; /* accent foncé / hover */
+    --bordeaux-pale:#F1DEDC; /* fond léger */
+    --vine:#4C5E37;          /* vert feuille de vigne */
+    --vine-deep:#38431F;     /* vert foncé */
+    --vine-pale:#E4E9D6;     /* fond léger vert */
+    --gold:#B4813F;          /* accent doré, avec parcimonie */
+    --cream:#FBF8F1;
+    --line:rgba(42,20,24,.14);
+    --line-strong:rgba(42,20,24,.24);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--parch);
+    color:var(--ink);
+    font-family:'Work Sans',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--bordeaux);color:var(--cream)}
+  a{color:inherit}
+  img,svg{display:block;max-width:100%}
+
+  /* ---------- utilities ---------- */
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  .eyebrow{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-weight:500;
+    letter-spacing:.04em;
+    font-size:1.02rem;
+    color:var(--bordeaux);
+    display:flex;align-items:center;gap:12px;
+  }
+  .eyebrow::before{content:"";width:30px;height:1px;background:var(--gold)}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.06;letter-spacing:-.01em;color:var(--ink)}
+  .section-title{font-size:clamp(2rem,4.3vw,3.1rem);margin:14px 0 0;font-weight:600}
+  .section-title em{font-style:italic;color:var(--bordeaux);font-weight:500}
+  .lede{color:var(--ink-dim);font-size:1.02rem;max-width:56ch}
+
+  /* ---------- nav ---------- */
+  header.nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    backdrop-filter:blur(10px);
+    background:rgba(244,238,224,.86);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{
+    width:42px;height:42px;flex:none;border-radius:10px;
+    background:var(--bordeaux);color:var(--parch);
+    display:grid;place-items:center;font-family:'Fraunces',serif;font-size:1.55rem;
+    box-shadow:0 3px 0 var(--gold);
+  }
+  .brand .word{font-family:'Fraunces',serif;font-weight:700;font-size:1.12rem;letter-spacing:.01em;color:var(--ink)}
+  .brand .word em{font-style:italic;font-weight:500;color:var(--bordeaux)}
+  .nav-links{display:flex;gap:30px;align-items:center}
+  .nav-links a{color:var(--ink-dim);text-decoration:none;font-size:.92rem;font-weight:500;transition:color .2s}
+  .nav-links a:hover{color:var(--bordeaux)}
+  .nav-cta{
+    background:var(--vine);color:var(--cream)!important;
+    padding:11px 22px;border-radius:30px;font-weight:600;
+  }
+  .nav-cta:hover{background:var(--vine-deep)!important}
+  .burger{display:none;background:none;border:0;color:var(--ink);font-size:1.5rem;cursor:pointer}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;min-height:96vh;display:flex;align-items:center;
+    padding-top:76px;overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(circle,var(--line-strong) 1.3px,transparent 1.3px);
+    background-size:26px 26px;
+    mask-image:radial-gradient(circle at 78% 30%,#000 0%,transparent 62%);
+    opacity:.9;
+  }
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .95fr;gap:40px;align-items:center;width:100%}
+  .hero h1{font-size:clamp(2.6rem,6.4vw,5rem);font-weight:700;margin:20px 0 20px}
+  .hero h1 em{font-style:italic;color:var(--bordeaux);font-weight:500}
+  .hero p.lede{font-size:1.14rem;margin-bottom:32px}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    font-family:'Work Sans',sans-serif;font-weight:600;font-size:.94rem;
+    padding:15px 28px;border-radius:30px;text-decoration:none;cursor:pointer;
+    border:1px solid transparent;transition:.2s;display:inline-block
+  }
+  .btn-primary{background:var(--bordeaux);color:var(--cream)}
+  .btn-primary:hover{background:var(--bordeaux-deep);transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line-strong);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--bordeaux);color:var(--bordeaux)}
+
+  .emblem{position:relative;justify-self:center;width:340px;height:340px;display:grid;place-items:center}
+  .emblem svg{width:100%;height:100%;animation:sway 7s ease-in-out infinite}
+  @keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+
+  /* marquee */
+  .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--parch-2);overflow:hidden;white-space:nowrap}
+  .strip-track{display:inline-flex;gap:44px;padding:16px 24px;animation:scroll 26s linear infinite;font-family:'Fraunces',serif;font-style:italic;font-size:1rem;color:var(--ink-dim)}
+  .strip-track span b{font-style:normal;font-weight:700;color:var(--bordeaux)}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- sections ---------- */
+  section{padding:100px 0;position:relative}
+  .lead-row{margin-bottom:52px;max-width:660px}
+  .lead-row p{margin-top:16px}
+
+  /* ateliers */
+  .disc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .disc-card{background:var(--cream);padding:38px 30px;position:relative;transition:background .3s;min-height:290px;display:flex;flex-direction:column;grid-column:span 2}
+  .disc-card:nth-child(4){grid-column:2 / span 2}
+  .disc-card:nth-child(5){grid-column:4 / span 2}
+  .disc-card:hover{background:var(--bordeaux-pale)}
+  .disc-card .ico{font-size:1.6rem;color:var(--vine)}
+  .disc-card h3{font-size:1.55rem;margin:14px 0 12px}
+  .disc-card p{color:var(--ink-dim);font-size:.95rem;flex:1}
+  .disc-card .tag{margin-top:18px;font-family:'Fraunces',serif;font-style:italic;font-size:.86rem;color:var(--bordeaux)}
+  .gear-link{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim);background:none;border:0;padding:0;cursor:pointer;margin-top:16px;align-self:flex-start;transition:color .2s}
+  .gear-link:hover{color:var(--bordeaux)}
+  .gear-link::after{content:"→";transition:transform .2s}
+  .gear-link:hover::after{transform:translateX(3px)}
+
+  /* valeurs (mots de vigne) */
+  .values{background:var(--vine-pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .val-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 34px;margin-top:16px}
+  .val{padding-top:22px;border-top:2px solid var(--vine)}
+  .val h3{font-size:1.14rem;margin-bottom:8px}
+  .val .fr{font-family:'Fraunces',serif;font-style:italic;color:var(--vine-deep);font-size:.86rem;display:block;margin-bottom:6px}
+  .val p{color:var(--ink-dim);font-size:.92rem}
+
+  /* équipe */
+  .coach-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;max-width:700px;margin:0 auto}
+  .coach{background:var(--cream);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.3s}
+  .coach:hover{border-color:var(--bordeaux);transform:translateY(-4px)}
+  .coach .photo{height:170px;background:linear-gradient(135deg,var(--bordeaux-pale),var(--parch-2));position:relative;display:grid;place-items:center;border-bottom:1px solid var(--line)}
+  .coach .photo .ini{font-family:'Fraunces',serif;font-size:3rem;font-weight:700;color:var(--bordeaux);opacity:.85}
+  .coach .body{padding:24px}
+  .coach .body h3{font-size:1.25rem}
+  .coach .role{font-family:'Fraunces',serif;font-style:italic;font-size:.86rem;color:var(--vine-deep);margin:5px 0 12px}
+  .coach .cert{display:inline-flex;align-items:center;gap:6px;font-size:.66rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--bordeaux);border:1px solid var(--bordeaux);border-radius:20px;padding:4px 10px;margin-bottom:12px}
+  .coach .body p{color:var(--ink-dim);font-size:.9rem}
+
+  /* association: histoire + facts + galerie + actus */
+  .assoc{background:var(--parch-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .assoc-intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start;margin-top:40px}
+  .assoc-intro .story p{color:var(--ink-dim);margin-top:14px;font-size:.98rem}
+  .assoc-facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .assoc-fact{background:var(--cream);padding:24px 22px}
+  .assoc-fact .big{font-family:'Fraunces',serif;font-size:2.2rem;font-weight:700;color:var(--bordeaux);line-height:1}
+  .assoc-fact .lab{font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin-top:6px}
+
+  .sub-title{font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;color:var(--ink);margin:60px 0 22px;display:flex;align-items:center;gap:12px}
+  .sub-title::before{content:"";width:26px;height:1px;background:var(--gold)}
+
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .ph{position:relative;aspect-ratio:1/1;border-radius:14px;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;overflow:hidden;color:var(--cream)}
+  .ph .icon{font-size:1.7rem;opacity:.9}
+  .ph .cap{font-family:'Fraunces',serif;font-style:italic;font-size:.86rem;margin-top:8px}
+  .ph.tone-1{background:linear-gradient(150deg,var(--bordeaux),var(--bordeaux-deep))}
+  .ph.tone-2{background:linear-gradient(150deg,var(--vine),var(--vine-deep))}
+  .ph.tone-3{background:linear-gradient(150deg,var(--gold),#8C6428)}
+  .ph.tone-4{background:linear-gradient(150deg,var(--ink),#150a0c)}
+  .ph.tall{grid-row:span 2;aspect-ratio:auto}
+
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .news-card{background:var(--cream);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
+  .news-card:hover{border-color:var(--bordeaux);transform:translateY(-4px)}
+  .news-card .thumb{height:110px;display:grid;place-items:center;color:var(--cream);font-size:1.5rem}
+  .news-card .nbody{padding:22px;flex:1;display:flex;flex-direction:column}
+  .news-card .date{font-family:'Fraunces',serif;font-style:italic;font-size:.82rem;color:var(--bordeaux)}
+  .news-card h4{font-size:1.08rem;margin:8px 0 8px}
+  .news-card p{color:var(--ink-dim);font-size:.9rem;flex:1}
+
+  .event-tabs{margin-top:8px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 24px}
+  .tab,.etab{font-weight:600;font-size:.84rem;padding:10px 20px;border:1px solid var(--line-strong);background:var(--cream);color:var(--ink-dim);cursor:pointer;border-radius:30px;transition:.2s}
+  .tab.active,.etab.active{background:var(--bordeaux);color:var(--cream);border-color:var(--bordeaux)}
+  .events-list{display:flex;flex-direction:column;gap:14px;margin-top:22px}
+  .event-card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:20px 24px;display:flex;gap:20px;align-items:center;transition:.2s}
+  .event-card.is-hidden{display:none}
+  .evt-date{flex:0 0 auto;width:66px;text-align:center;font-family:'Fraunces',serif}
+  .evt-date .d{display:block;font-size:1.3rem;font-weight:700;color:var(--bordeaux);line-height:1}
+  .evt-date .m{display:block;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-dim);margin-top:4px}
+  .evt-body{flex:1;border-left:1px solid var(--line);padding-left:20px}
+  .evt-tag{font-size:.66rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:20px;display:inline-block}
+  .evt-tag.concert{background:var(--bordeaux);color:var(--cream)}
+  .evt-tag.assoc{background:transparent;color:var(--vine-deep);border:1px solid var(--vine)}
+  .event-card h4{font-size:1.02rem;margin:8px 0 4px}
+  .event-card p{color:var(--ink-dim);font-size:.9rem;margin:0}
+
+  /* horaires */
+  .schedule{background:var(--vine-pale);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .grid-table{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .schedule-wrap{position:relative}
+  .scroll-hint{display:none;font-family:'Fraunces',serif;font-style:italic;font-size:.8rem;color:var(--bordeaux);margin-bottom:10px}
+  .gh{background:var(--ink);padding:14px 8px;text-align:center;font-weight:600;letter-spacing:.04em;font-size:.76rem;color:var(--cream)}
+  .gc{background:var(--cream);min-height:74px;padding:8px;display:flex;flex-direction:column;gap:6px}
+  .gc.is-empty::after{content:"—";display:block;text-align:center;padding:18px 0;color:var(--ink-dim);opacity:.5}
+  .slot{padding:8px 9px;border-radius:8px;font-size:.75rem;line-height:1.35;border-left:3px solid}
+  .slot.eveil{background:rgba(180,129,63,.14);border-left-color:var(--gold)}
+  .slot.chant{background:rgba(110,30,46,.10);border-left-color:var(--bordeaux)}
+  .slot.guitare{background:rgba(76,94,55,.12);border-left-color:var(--vine)}
+  .slot.piano{background:rgba(110,30,46,.06);border-left-color:#9a5d68}
+  .slot.ensemble{background:rgba(76,94,55,.06);border-left-color:#7c8f66;border-left-style:dashed}
+  .slot.is-hidden{display:none}
+  .slot b{font-size:.78rem;display:block}
+  .slot small{color:var(--ink-dim)}
+  .legend{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;font-size:.82rem;color:var(--ink-dim)}
+  .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+
+  /* inscription */
+  .enroll-grid{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
+  .enroll-aside h2{font-size:clamp(1.9rem,3.8vw,2.7rem)}
+  .enroll-aside p{color:var(--ink-dim);margin-top:16px}
+  .steps{margin-top:32px;display:flex;flex-direction:column}
+  .step{display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+  .step:last-child{border-bottom:1px solid var(--line)}
+  .step .n{font-family:'Fraunces',serif;font-weight:700;color:var(--bordeaux);font-size:1.1rem;width:28px;flex:none}
+  .step h4{font-size:.96rem;margin-bottom:3px}
+  .step p{margin:0;font-size:.86rem;color:var(--ink-dim)}
+
+  form{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:32px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field.full{grid-column:1/-1}
+  label{font-weight:600;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim)}
+  input,select,textarea{
+    background:var(--parch);border:1px solid var(--line-strong);color:var(--ink);
+    padding:12px 13px;border-radius:8px;font-family:'Work Sans';font-size:.92rem
+  }
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--bordeaux);outline-offset:1px}
+  textarea{resize:vertical;min-height:88px}
+  .chips{display:flex;gap:10px;flex-wrap:wrap}
+  .chip{flex:1;min-width:110px}
+  .chip input{display:none}
+  .chip label{display:block;text-align:center;padding:12px 10px;border:1px solid var(--line-strong);border-radius:8px;cursor:pointer;color:var(--ink-dim);transition:.2s;font-weight:500;text-transform:none;letter-spacing:0;font-size:.86rem}
+  .chip input:checked + label{border-color:var(--bordeaux);background:var(--bordeaux-pale);color:var(--bordeaux)}
+  form .btn-primary{width:100%;border:0;margin-top:6px;font-size:1rem}
+  .consent{font-size:.76rem;color:var(--ink-dim);margin-top:12px;text-align:center}
+
+  /* footer */
+  footer{background:var(--ink);color:var(--parch);padding:60px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:38px;margin-bottom:44px}
+  .foot-grid h4{font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.76rem;color:var(--gold);margin-bottom:16px}
+  .foot-grid a,.foot-grid p{display:block;color:rgba(244,238,224,.72);text-decoration:none;font-size:.9rem;margin-bottom:10px;transition:color .2s}
+  .foot-grid a:hover{color:var(--parch)}
+  .foot-brand p{max-width:34ch}
+  .foot-brand .word{font-family:'Fraunces',serif;font-weight:700;font-size:1.2rem;color:var(--parch)}
+  .foot-brand .word em{font-style:italic;font-weight:500;color:#D8A9AE}
+  .foot-bottom{border-top:1px solid rgba(244,238,224,.15);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.78rem;color:rgba(244,238,224,.55)}
+
+  /* modal (matériel) */
+  .gear-lightbox{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:rgba(20,8,10,.72);backdrop-filter:blur(4px);padding:30px}
+  .gear-lightbox.open{display:flex}
+  .gear-panel{background:var(--cream);border-radius:16px;max-width:440px;width:100%;padding:32px;position:relative}
+  .gear-panel h4{font-family:'Fraunces',serif;font-size:1.3rem;color:var(--bordeaux);margin:0 0 16px}
+  .gear-panel ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+  .gear-panel li{color:var(--ink);font-size:.94rem;padding-left:20px;position:relative}
+  .gear-panel li::before{content:"♪";position:absolute;left:0;color:var(--vine)}
+  .gear-panel .close{position:absolute;top:14px;right:18px;background:none;border:0;color:var(--ink-dim);font-size:1.5rem;line-height:1;cursor:pointer}
+
+  /* mobile bar */
+  .mobile-cta{display:none}
+  @media(max-width:900px){
+    .mobile-cta{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;
+      gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+      background:rgba(244,238,224,.97);border-top:1px solid var(--line);backdrop-filter:blur(8px);
+    }
+    .mobile-cta a{flex:1;text-align:center;text-decoration:none;font-weight:600;font-size:.84rem;padding:13px 10px;border-radius:30px}
+    .mobile-cta .m-assoc{background:var(--parch-2);color:var(--ink);border:1px solid var(--line-strong)}
+    .mobile-cta .m-enroll{background:var(--bordeaux);color:var(--cream)}
+    footer{padding-bottom:92px}
+  }
+
+  /* responsive */
+  @media(max-width:1024px){
+    .schedule-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+    .grid-table{grid-template-columns:repeat(6,minmax(130px,1fr));min-width:720px}
+    .scroll-hint{display:block}
+  }
+  @media(max-width:900px){
+    .nav-links{
+      display:none;position:absolute;top:76px;left:0;right:0;
+      flex-direction:column;gap:0;background:var(--parch);
+      border-bottom:1px solid var(--line);padding:8px 0;
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:15px 28px;width:100%;border-bottom:1px solid var(--line)}
+    .nav-links .nav-cta{margin:10px 28px;width:auto;text-align:center;border-radius:30px}
+    .burger{display:block}
+    .hero-grid{grid-template-columns:1fr;gap:30px;text-align:left}
+    .emblem{order:-1;width:210px;height:210px}
+    .disc-grid{grid-template-columns:1fr}
+    .disc-card,.disc-card:nth-child(4),.disc-card:nth-child(5){grid-column:1 / -1}
+    .val-grid{grid-template-columns:1fr 1fr}
+    .coach-grid{grid-template-columns:1fr}
+    .enroll-grid{grid-template-columns:1fr;gap:34px}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .assoc-intro{grid-template-columns:1fr;gap:34px}
+    .gallery-grid{grid-template-columns:repeat(3,1fr)}
+    .ph.tall{grid-row:auto;aspect-ratio:1/1}
+    .news-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 20px}
+    .form-row{grid-template-columns:1fr}
+    .val-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .gallery-grid{grid-template-columns:1fr 1fr}
+    .news-grid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "La Clef des Vignes",
+  "description": "Association de musique proposant éveil musical, chant choral, guitare, piano et ateliers d'ensemble pour tous les âges.",
+  "url": "https://clefdesvignes.prutopia.net/",
+  "email": "contact@clefdesvignes.prutopia.net",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "[Adresse à compléter]",
+    "addressLocality": "[Ville]",
+    "postalCode": "[Code postal]",
+    "addressCountry": "FR"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#" class="brand">
+      <span class="mark">&#119070;</span>
+      <span class="word">La Clef <em>des Vignes</em></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#ateliers">Ateliers</a>
+      <a href="#valeurs">Valeurs</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#association">L'association</a>
+      <a href="#horaires">Horaires</a>
+      <a href="#inscription" class="nav-cta">Pré-inscription</a>
+    </nav>
+    <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Association musicale — cœur du vignoble</p>
+      <h1>La musique<br>a ses <em>racines</em><br>ici.</h1>
+      <p class="lede">Éveil musical, chant choral, guitare, piano et ateliers d'ensemble, entre ceps et clochers. Une école associative où l'on apprend à son rythme, comme un vin qui prend le temps de sa maturation.</p>
+      <div class="hero-actions">
+        <a href="#inscription" class="btn btn-primary">Pré-inscrivez-vous</a>
+        <a href="#ateliers" class="btn btn-ghost">Découvrir les ateliers</a>
+      </div>
+    </div>
+    <div class="emblem">
+      <svg viewBox="0 0 320 320" fill="none">
+        <path d="M160 40 C160 40 205 60 205 105 C205 140 175 155 150 160 C120 166 100 185 100 210 C100 232 118 250 142 250 C166 250 184 232 184 210 C184 195 173 183 158 183" stroke="#6E1E2E" stroke-width="7" stroke-linecap="round"/>
+        <circle cx="142" cy="252" r="9" fill="#6E1E2E"/>
+        <path d="M205 105 C205 105 232 92 234 66" stroke="#4C5E37" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="234" cy="60" r="7" fill="#4C5E37"/>
+        <circle cx="244" cy="72" r="6" fill="#4C5E37"/>
+        <circle cx="226" cy="76" r="6" fill="#4C5E37"/>
+        <path d="M234 66 C244 55 248 40 244 28" stroke="#4C5E37" stroke-width="4" stroke-linecap="round"/>
+        <path d="M96 208 C96 208 68 198 64 172" stroke="#4C5E37" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="60" cy="166" r="7" fill="#4C5E37"/>
+        <circle cx="50" cy="176" r="6" fill="#4C5E37"/>
+        <circle cx="68" cy="180" r="6" fill="#4C5E37"/>
+        <path d="M64 172 C50 165 40 152 40 138" stroke="#4C5E37" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="strip">
+  <div class="strip-track">
+    <span>Éveil musical</span><span>•</span><span><b>Chant choral</b></span><span>•</span><span>Guitare</span><span>•</span><span>Piano</span><span>•</span><span><b>Ensemble</b></span><span>•</span>
+    <span>Éveil musical</span><span>•</span><span><b>Chant choral</b></span><span>•</span><span>Guitare</span><span>•</span><span>Piano</span><span>•</span><span><b>Ensemble</b></span><span>•</span>
+  </div>
+</div>
+
+<!-- ATELIERS -->
+<section id="ateliers">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">Nos ateliers</p>
+      <h2 class="section-title">Cinq façons <em>d'apprendre</em></h2>
+      <p class="lede">De la première comptine au premier concert, chaque atelier a sa propre saison. On vous accompagne où que vous en soyez, du bourgeon à la pleine maturité.</p>
+    </div>
+    <div class="disc-grid">
+      <div class="disc-card">
+        <span class="ico">🌱</span>
+        <h3>Éveil musical</h3>
+        <p>Comptines, percussions corporelles et premiers instruments pour découvrir le son et le rythme en s'amusant, en petit groupe.</p>
+        <span class="tag">Dès 3 ans · Parents-enfants</span>
+        <button class="gear-link" data-gear="eveil">Matériel nécessaire</button>
+      </div>
+      <div class="disc-card">
+        <span class="ico">🎤</span>
+        <h3>Chant choral</h3>
+        <p>Poser sa voix, chanter à plusieurs voix, apprendre un répertoire vivant. Une chorale conviviale ouverte à tous les niveaux.</p>
+        <span class="tag">Dès 7 ans · Tous niveaux</span>
+        <button class="gear-link" data-gear="chant">Matériel nécessaire</button>
+      </div>
+      <div class="disc-card">
+        <span class="ico">🎸</span>
+        <h3>Guitare</h3>
+        <p>Classique, folk ou moderne : technique, accompagnement et jeu en groupe, du premier accord aux premières compositions.</p>
+        <span class="tag">Dès 8 ans · Individuel ou duo</span>
+        <button class="gear-link" data-gear="guitare">Matériel nécessaire</button>
+      </div>
+      <div class="disc-card">
+        <span class="ico">🎹</span>
+        <h3>Piano</h3>
+        <p>Lecture de partition, technique et interprétation, avec un répertoire choisi selon les goûts de chacun. Cours individuels.</p>
+        <span class="tag">Dès 6 ans · Individuel</span>
+        <button class="gear-link" data-gear="piano">Matériel nécessaire</button>
+      </div>
+      <div class="disc-card">
+        <span class="ico">🎻</span>
+        <h3>Ensemble & orchestre</h3>
+        <p>L'assemblage des instruments et des voix. Répétitions collectives pour préparer les concerts de l'association, deux fois par an.</p>
+        <span class="tag">Tous instruments · Sur invitation</span>
+        <button class="gear-link" data-gear="ensemble">Matériel nécessaire</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALEURS -->
+<section id="valeurs" class="values">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">Notre philosophie</p>
+      <h2 class="section-title">Le temps de la <em>vigne</em></h2>
+      <p class="lede">Comme une vigne, la musique se cultive dans la durée. Ces six mots guident notre pédagogie, du premier bourgeon jusqu'à la vendange.</p>
+    </div>
+    <div class="val-grid">
+      <div class="val"><span class="fr">Racines</span><h3>Transmission</h3><p>Un ancrage local fort, où chaque professeur transmet autant sa technique que son goût pour la musique.</p></div>
+      <div class="val"><span class="fr">Bourgeon</span><h3>Découverte</h3><p>Aucun prérequis pour commencer : chaque élève démarre à son rythme, sans jugement sur le niveau.</p></div>
+      <div class="val"><span class="fr">Floraison</span><h3>Progression</h3><p>Une pédagogie patiente, qui laisse le temps à chacun de s'épanouir avant de passer à l'étape suivante.</p></div>
+      <div class="val"><span class="fr">Assemblage</span><h3>Jouer ensemble</h3><p>La musique se vit à plusieurs : chorale, orchestre et ateliers collectifs sont au cœur du projet associatif.</p></div>
+      <div class="val"><span class="fr">Vendange</span><h3>Les concerts</h3><p>Deux rendez-vous par an récoltent le fruit du travail de l'année, devant famille et amis.</p></div>
+      <div class="val"><span class="fr">Partage</span><h3>Convivialité</h3><p>Répétitions, pique-niques musicaux et fête de fin d'année : la musique se déguste aussi ensemble.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">L'encadrement</p>
+      <h2 class="section-title">Des professeurs <em>passionnés et diplômés</em></h2>
+      <p class="lede">Nos ateliers sont assurés par des enseignants diplômés, formés à la pédagogie comme à la pratique en public, pour un apprentissage sûr et adapté à chacun.</p>
+    </div>
+    <div class="coach-grid">
+      <div class="coach">
+        <div class="photo"><span class="ini">MC</span></div>
+        <div class="body">
+          <h3>[Prénom Nom]</h3>
+          <p class="role">Direction artistique · Chant choral</p>
+          <span class="cert">Diplômée d'État</span>
+          <p>Chef de chœur depuis plus de quinze ans, elle dirige l'ensemble vocal de l'association et coordonne les ateliers d'éveil musical.</p>
+        </div>
+      </div>
+      <div class="coach">
+        <div class="photo"><span class="ini">TR</span></div>
+        <div class="body">
+          <h3>[Prénom Nom]</h3>
+          <p class="role">Guitare · Piano · Ensemble</p>
+          <span class="cert">Professeur diplômé</span>
+          <p>Musicien polyvalent, il enseigne guitare et piano avec une approche progressive, et anime les répétitions d'orchestre.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSOCIATION : histoire + galerie + actus -->
+<section id="association" class="assoc">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">L'association</p>
+      <h2 class="section-title">Notre histoire, <em>en quelques mots</em></h2>
+      <p class="lede">Une aventure associative née de l'envie de faire vivre la musique au village, saison après saison.</p>
+    </div>
+
+    <div class="assoc-intro">
+      <div class="story">
+        <p>La Clef des Vignes est née de la rencontre de quelques passionnés de musique, bien décidés à créer un lieu où l'on apprend sans pression, entouré des ceps et des clochers du village.</p>
+        <p>Au fil des saisons, l'association s'est ouverte à de nouvelles disciplines et à tous les âges, tout en gardant le même esprit : la patience, le plaisir de jouer et l'envie de transmettre.</p>
+        <p>Aujourd'hui, c'est un lieu de vie où familles, enfants et adultes se retrouvent chaque semaine autour d'un instrument ou d'une partition.</p>
+      </div>
+      <div class="assoc-facts">
+        <div class="assoc-fact"><div class="big">[Année]</div><div class="lab">Année de création</div></div>
+        <div class="assoc-fact"><div class="big">5</div><div class="lab">Ateliers proposés</div></div>
+        <div class="assoc-fact"><div class="big">2</div><div class="lab">Concerts par an</div></div>
+        <div class="assoc-fact"><div class="big">3 ans</div><div class="lab">Âge d'accueil minimum</div></div>
+      </div>
+    </div>
+
+    <h3 class="sub-title">La vie de l'association</h3>
+    <div class="gallery-grid">
+      <div class="ph tone-1 tall"><span class="icon">🎼</span><span class="cap">Répétition hebdomadaire</span></div>
+      <div class="ph tone-2"><span class="icon">🍇</span><span class="cap">Vendanges musicales</span></div>
+      <div class="ph tone-3"><span class="icon">🎪</span><span class="cap">Fête de la musique</span></div>
+      <div class="ph tone-4"><span class="icon">🎶</span><span class="cap">Concert de printemps</span></div>
+      <div class="ph tone-2"><span class="icon">🎓</span><span class="cap">Audition des élèves</span></div>
+      <div class="ph tone-1"><span class="icon">🥂</span><span class="cap">Assemblée générale</span></div>
+    </div>
+
+    <h3 class="sub-title">Actualités</h3>
+    <div class="news-grid">
+      <article class="news-card">
+        <div class="thumb tone-1">🎤</div>
+        <div class="nbody">
+          <span class="date">Atelier hebdomadaire</span>
+          <h4>La chorale ouvre ses portes</h4>
+          <p>Chaque semaine, un nouveau créneau d'essai gratuit pour découvrir le chant choral, sans engagement et sans prérequis.</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <div class="thumb tone-2">🍇</div>
+        <div class="nbody">
+          <span class="date">[Mois Année]</span>
+          <h4>Concert des vendanges</h4>
+          <p>Les élèves de l'association se sont produits lors de la fête des vendanges du village, devant un public nombreux.</p>
+        </div>
+      </article>
+      <article class="news-card">
+        <div class="thumb tone-3">🎹</div>
+        <div class="nbody">
+          <span class="date">[Mois Année]</span>
+          <h4>Nouveau : ateliers piano</h4>
+          <p>Face à la demande, un nouveau créneau de piano individuel ouvre ses portes le mercredi après-midi.</p>
+        </div>
+      </article>
+    </div>
+
+    <h3 class="sub-title">Événements à venir</h3>
+    <div class="tabs event-tabs">
+      <button class="etab active" data-cat="all">Tous</button>
+      <button class="etab" data-cat="concert">Concerts</button>
+      <button class="etab" data-cat="assoc">Association</button>
+    </div>
+    <div class="events-list">
+      <article class="event-card" data-cat="concert">
+        <div class="evt-date"><span class="d">14</span><span class="m">Juin</span></div>
+        <div class="evt-body">
+          <span class="evt-tag concert">Concert</span>
+          <h4>Concert de fin d'année</h4>
+          <p>Tous les ateliers réunis sur scène, à la salle des fêtes du village. Entrée libre.</p>
+        </div>
+      </article>
+      <article class="event-card" data-cat="assoc">
+        <div class="evt-date"><span class="d">21</span><span class="m">Sept</span></div>
+        <div class="evt-body">
+          <span class="evt-tag assoc">Association</span>
+          <h4>Forum des associations</h4>
+          <p>Venez rencontrer l'équipe et essayer un instrument sur notre stand.</p>
+        </div>
+      </article>
+      <article class="event-card" data-cat="concert">
+        <div class="evt-date"><span class="d">12</span><span class="m">Oct</span></div>
+        <div class="evt-body">
+          <span class="evt-tag concert">Concert</span>
+          <h4>Concert des vendanges</h4>
+          <p>Un rendez-vous convivial en plein air, entre musique et dégustation.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HORAIRES -->
+<section id="horaires" class="schedule">
+  <div class="wrap">
+    <div class="lead-row">
+      <p class="eyebrow">Planning hebdomadaire</p>
+      <h2 class="section-title">Trouvez votre <em>créneau</em></h2>
+      <p class="lede">Saison en cours. Les cours d'essai sont gratuits sur réservation, quel que soit le créneau choisi.</p>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-disc="all">Tous les ateliers</button>
+      <button class="tab" data-disc="eveil">Éveil musical</button>
+      <button class="tab" data-disc="chant">Chant choral</button>
+      <button class="tab" data-disc="guitare">Guitare</button>
+      <button class="tab" data-disc="piano">Piano</button>
+      <button class="tab" data-disc="ensemble">Ensemble</button>
+    </div>
+
+    <div class="schedule-wrap">
+      <div class="scroll-hint">Faites glisser pour voir toute la semaine →</div>
+      <div class="schedule-scroll">
+      <div class="grid-table">
+        <div class="gh">Lun</div><div class="gh">Mar</div><div class="gh">Mer</div><div class="gh">Jeu</div><div class="gh">Ven</div><div class="gh">Sam</div>
+        <!-- LUN -->
+        <div class="gc"><div class="slot guitare"><b>Guitare — Débutants</b><small>17h30 – 18h30</small></div><div class="slot piano"><b>Piano</b><small>18h30 – 20h00</small></div></div>
+        <!-- MAR -->
+        <div class="gc"><div class="slot chant"><b>Chorale enfants</b><small>17h00 – 18h00</small></div><div class="slot chant"><b>Chorale ados &amp; adultes</b><small>18h30 – 20h00</small></div></div>
+        <!-- MER -->
+        <div class="gc"><div class="slot eveil"><b>Éveil musical</b><small>10h00 – 10h45</small></div><div class="slot piano"><b>Piano</b><small>14h00 – 18h00</small></div><div class="slot guitare"><b>Guitare</b><small>16h00 – 19h00</small></div></div>
+        <!-- JEU -->
+        <div class="gc"><div class="slot ensemble"><b>Ensemble instrumental</b><small>18h30 – 20h00</small></div></div>
+        <!-- VEN -->
+        <div class="gc"><div class="slot guitare"><b>Guitare — Confirmés</b><small>17h30 – 18h30</small></div><div class="slot piano"><b>Piano</b><small>18h30 – 20h00</small></div></div>
+        <!-- SAM -->
+        <div class="gc"><div class="slot eveil"><b>Éveil musical</b><small>09h30 – 10h15</small></div><div class="slot ensemble"><b>Orchestre — répétition</b><small>10h30 – 12h00</small></div></div>
+      </div>
+      </div>
+    </div>
+
+    <div class="legend">
+      <span><i style="background:var(--gold)"></i>Éveil musical</span>
+      <span><i style="background:var(--bordeaux)"></i>Chant choral</span>
+      <span><i style="background:var(--vine)"></i>Guitare</span>
+      <span><i style="background:#9a5d68"></i>Piano</span>
+      <span><i style="background:#7c8f66"></i>Ensemble</span>
+    </div>
+  </div>
+</section>
+
+<!-- INSCRIPTION -->
+<section id="inscription">
+  <div class="wrap enroll-grid">
+    <div class="enroll-aside">
+      <p class="eyebrow">Rejoindre l'association</p>
+      <h2>Pré-inscription &<br><em>cours d'essai</em></h2>
+      <div class="steps">
+        <div class="step"><span class="n">01</span><div><h4>Vous complétez le formulaire</h4><p>Choisissez l'atelier qui vous intéresse et le créneau souhaité.</p></div></div>
+        <div class="step"><span class="n">02</span><div><h4>Nous vous recontactons</h4><p>Un membre de l'équipe vous propose un créneau d'essai gratuit.</p></div></div>
+        <div class="step"><span class="n">03</span><div><h4>Vous venez essayer</h4><p>Premier cours offert, sans engagement ni matériel à apporter.</p></div></div>
+      </div>
+    </div>
+
+    <form>
+      <div class="form-row">
+        <div class="field"><label for="prenom">Prénom</label><input id="prenom" type="text" placeholder="Prénom" required></div>
+        <div class="field"><label for="nom">Nom</label><input id="nom" type="text" placeholder="Nom" required></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="email">E-mail</label><input id="email" type="email" placeholder="vous@exemple.fr" required></div>
+        <div class="field"><label for="tel">Téléphone</label><input id="tel" type="tel" placeholder="06 00 00 00 00"></div>
+      </div>
+      <div class="field full" style="margin-bottom:16px">
+        <label>Atelier souhaité</label>
+        <div class="chips">
+          <div class="chip"><input type="radio" name="atelier" id="a1"><label for="a1">Éveil</label></div>
+          <div class="chip"><input type="radio" name="atelier" id="a2"><label for="a2">Chant</label></div>
+          <div class="chip"><input type="radio" name="atelier" id="a3"><label for="a3">Guitare</label></div>
+          <div class="chip"><input type="radio" name="atelier" id="a4"><label for="a4">Piano</label></div>
+          <div class="chip"><input type="radio" name="atelier" id="a5"><label for="a5">Ensemble</label></div>
+        </div>
+      </div>
+      <div class="field full" style="margin-bottom:16px">
+        <label for="msg">Message (optionnel)</label>
+        <textarea id="msg" placeholder="Âge de l'élève, expérience musicale, disponibilités…"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Envoyer ma pré-inscription</button>
+      <p class="consent">En envoyant ce formulaire, vous acceptez d'être recontacté par l'association.</p>
+    </form>
+  </div>
+
+  <div class="gear-lightbox" id="gearBox" role="dialog" aria-modal="true" aria-label="Matériel nécessaire">
+    <div class="gear-panel">
+      <button class="close" id="gearClose" aria-label="Fermer">✕</button>
+      <h4 id="gearTitle"></h4>
+      <ul id="gearList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <p class="word" style="margin-bottom:16px">La Clef <em>des Vignes</em></p>
+        <p>Association de musique au cœur du vignoble. Éveil musical, chant choral, guitare, piano et ateliers d'ensemble pour tous les âges.</p>
+      </div>
+      <div>
+        <h4>Ateliers</h4>
+        <a href="#ateliers">Éveil musical</a><a href="#ateliers">Chant choral</a><a href="#ateliers">Guitare</a><a href="#ateliers">Piano</a><a href="#ateliers">Ensemble</a>
+      </div>
+      <div>
+        <h4>Association</h4>
+        <a href="#valeurs">Nos valeurs</a><a href="#equipe">L'équipe</a><a href="#association">Histoire</a><a href="#horaires">Horaires</a><a href="#inscription">Pré-inscription</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Salle associative<br>[Adresse à compléter]<br>[Code postal] [Ville]</p>
+        <a href="tel:+33000000000">[Téléphone]</a>
+        <a href="mailto:contact@clefdesvignes.prutopia.net">contact@clefdesvignes.prutopia.net</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 La Clef des Vignes</span>
+      <span>Mentions légales · Politique de confidentialité</span>
+    </div>
+  </div>
+</footer>
+
+<!-- BARRE MOBILE -->
+<div class="mobile-cta">
+  <a href="#association" class="m-assoc">L'association</a>
+  <a href="#inscription" class="m-enroll">Pré-inscrivez-vous</a>
+</div>
+
+<script>
+  // burger menu
+  const burger = document.querySelector('.burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // schedule tabs
+  const tabs = document.querySelectorAll('.tab');
+  const slots = document.querySelectorAll('.slot');
+  const cols = document.querySelectorAll('.gc');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const disc = tab.dataset.disc;
+      slots.forEach(s => {
+        s.classList.toggle('is-hidden', disc !== 'all' && !s.classList.contains(disc));
+      });
+      cols.forEach(col => {
+        const visible = [...col.querySelectorAll('.slot')].some(s => !s.classList.contains('is-hidden'));
+        col.classList.toggle('is-empty', !visible);
+      });
+    });
+  });
+
+  // event tabs
+  const etabs = document.querySelectorAll('.etab');
+  const events = document.querySelectorAll('.event-card');
+  etabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      etabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const cat = tab.dataset.cat;
+      events.forEach(e => e.classList.toggle('is-hidden', cat !== 'all' && e.dataset.cat !== cat));
+    });
+  });
+
+  // gear modal
+  const gearData = {
+    eveil: { title: "Éveil musical", items: ["Tenue confortable", "Une bouteille d'eau", "Rien d'autre à prévoir : le matériel est fourni"] },
+    chant: { title: "Chant choral", items: ["Aucun matériel requis", "Un carnet pour noter les paroles (facultatif)"] },
+    guitare: { title: "Guitare", items: ["Une guitare (classique ou folk)", "Un accordeur ou une application d'accordeur", "Un pupitre si possible"] },
+    piano: { title: "Piano", items: ["Un accès à un piano ou clavier pour s'entraîner à la maison", "Un cahier de musique fourni en cours"] },
+    ensemble: { title: "Ensemble & orchestre", items: ["Votre instrument habituel", "Le répertoire distribué en amont des répétitions"] }
+  };
+  const gearBox = document.getElementById('gearBox');
+  const gearTitle = document.getElementById('gearTitle');
+  const gearList = document.getElementById('gearList');
+  function openGear(key){
+    const d = gearData[key];
+    if(!d) return;
+    gearTitle.textContent = d.title;
+    gearList.innerHTML = d.items.map(i => `<li>${i}</li>`).join('');
+    gearBox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeGear(){
+    gearBox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.gear-link').forEach(chip => {
+    chip.addEventListener('click', () => openGear(chip.dataset.gear));
+  });
+  document.getElementById('gearClose').addEventListener('click', closeGear);
+  gearBox.addEventListener('click', e => { if(e.target === gearBox) closeGear(); });
+  document.addEventListener('keydown', e => { if(e.key === 'Escape') closeGear(); });
+</script>
+
+</body>
+</html>
